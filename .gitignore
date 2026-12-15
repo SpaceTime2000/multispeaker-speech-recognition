@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+*.zip
+*.safetensors
+*.pt
+*.wav
+outputs/
+data/
+.ipynb_checkpoints/
